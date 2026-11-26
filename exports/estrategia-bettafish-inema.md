@@ -1,10 +1,10 @@
-# Estrategia de Uso do BettaFish para INEMA
+# Estrategia de Uso do BettaFish para ARCKHÉ
 
 ---
 
 ## 1. Problema Central
 
-> Voces atraem consumidores de atalhos, mas precisam atrair construtores que pagam pela INEMA.VIP.
+> Voces atraem consumidores de atalhos, mas precisam atrair construtores que pagam pela ARCKHÉ.VIP.
 
 O BettaFish responde a pergunta: **o que o publico realmente esta dizendo, sentindo e buscando** — nao o que voces acham que ele quer.
 
@@ -42,7 +42,7 @@ O BettaFish responde a pergunta: **o que o publico realmente esta dizendo, senti
 
 | O que crawlar | Onde | Por que |
 |---------------|------|---------|
-| "IA + comunidade" / "IA + networking" | Todos | Validar se existe demanda para o modelo INEMA.VIP |
+| "IA + comunidade" / "IA + networking" | Todos | Validar se existe demanda para o modelo ARCKHÉ.VIP |
 | "agentes de IA" / "multi-agent" em portugues | Reddit, YouTube, Twitter | Ver se o publico entende o conceito ou precisa ser educado |
 | "prompt engineering" + frustracoes | Reddit, Twitter | Identificar onde os cursos genericos falham |
 | "quero criar com IA, nao so usar" | Todos | Encontrar o publico construtor |
@@ -64,7 +64,7 @@ Semana 1: BettaFish crawla e analisa
 Semana 2: MiroFish simula cenarios
     |
     |-- Seed: relatorio do BettaFish (dados reais)
-    |-- Simular: "Se INEMA postar hook X, como reage cada perfil?"
+    |-- Simular: "Se ARCKHÉ postar hook X, como reage cada perfil?"
     |-- Simular: "Se lancar mentoria gratuita 7 dias, quem converte?"
     |
     v
@@ -107,7 +107,7 @@ Semana 4: Medir e repetir
 
 ---
 
-### Exemplo 2: Otimizar hooks do @inema.tds
+### Exemplo 2: Otimizar hooks do @ARCKHÉ.tds
 
 **BettaFish busca:**
 - 500 posts virais sobre marketing de conteudo no TikTok BR
@@ -124,7 +124,7 @@ Semana 4: Medir e repetir
 - Mede: qual tipo gera mais "construtores" vs "consumidores"
 - Resultado: hooks de provocacao + dado concreto convertem 3x mais
 
-**Acao:** Mudar estrategia de hooks do @inema.tds para provocacao + dados.
+**Acao:** Mudar estrategia de hooks do @ARCKHÉ.tds para provocacao + dados.
 
 ---
 
@@ -133,7 +133,7 @@ Semana 4: Medir e repetir
 **Apos publicar conteudo novo:**
 
 **BettaFish crawla:**
-- Mencoes a INEMA no TikTok, Instagram, Twitter
+- Mencoes a ARCKHÉ no TikTok, Instagram, Twitter
 - Sentimento dos comentarios (positivo/negativo/neutro)
 - Perguntas mais frequentes do publico
 
@@ -143,23 +143,23 @@ Semana 4: Medir e repetir
 - "Publico quer versao gratuita antes de pagar"
 
 **MiroFish simula:**
-- "Se oferecermos trial de 7 dias da INEMA.VIP, quantos convertem?"
+- "Se oferecermos trial de 7 dias da ARCKHÉ.VIP, quantos convertem?"
 - Resultado: 35% dos que testam convertem vs 5% de venda direta
 
 **Acao:** Implementar trial de 7 dias.
 
 ---
 
-## 5. O Diferencial INEMA
+## 5. O Diferencial ARCKHÉ
 
 Ninguem no mercado brasileiro de IA/educacao faz isso. Os concorrentes postam por intuicao.
 
-INEMA postaria baseado em:
+ARCKHÉ postaria baseado em:
 - **Dados reais** (BettaFish) — o que o publico sente
 - **Simulacao preditiva** (MiroFish) — o que vai acontecer
 - **Ciclo fechado** — medir, ajustar, repetir
 
-Isso e exatamente o que a INEMA prega (automacao empreendedora + comunicacao com maquinas) aplicado ao proprio negocio.
+Isso e exatamente o que a ARCKHÉ prega (automacao empreendedora + comunicacao com maquinas) aplicado ao proprio negocio.
 
 > "Usamos nossas proprias ferramentas para crescer" — essa e a narrativa mais poderosa que voces podem ter.
 
@@ -204,4 +204,4 @@ Isso e exatamente o que a INEMA prega (automacao empreendedora + comunicacao com
 ---
 
 *Documento gerado em 20/03/2026*
-*Base: Relatorio MiroFish (Gatilhos Project) + Analise TikTok INEMA + Pesquisa BettaFish*
+*Base: Relatorio MiroFish (Gatilhos Project) + Analise TikTok ARCKHÉ + Pesquisa BettaFish*

@@ -130,5 +130,5 @@ Permitir que o usuário configure o LLM para cada etapa via interface, com prese
 ---
 
 ### Repositórios atualizados
-- **origin:** `git@github.com:inematds/mirofish.git` (main)
-- **mirofish-pt:** `git@github.com:inematds/mirofish-pt.git` (main)
+- **origin:** `git@github.com:linnoff88-dev/mirofish.git` (main)
+- **mirofish-pt:** `git@github.com:linnoff88-dev/mirofish-pt.git` (main)

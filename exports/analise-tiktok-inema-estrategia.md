@@ -1,42 +1,42 @@
-# Analise de Conteudo e Estrategia — INEMA TikTok
+# Analise de Conteudo e Estrategia — ARCKHÉ TikTok
 ## Cruzamento: Perfis TikTok + Relatorio MiroFish (Gatilhos Project)
 
 ---
 
-## 1. Ecossistema INEMA — Visao Geral
+## 1. Ecossistema ARCKHÉ — Visao Geral
 
-A INEMA opera uma estrategia de **multiplas contas especializadas** que funcionam como funis de aquisicao para diferentes avatares de cliente:
+A ARCKHÉ opera uma estrategia de **multiplas contas especializadas** que funcionam como funis de aquisicao para diferentes avatares de cliente:
 
 | Conta | Foco | Plataforma |
 |-------|------|------------|
-| @inema.tds | Marketing de Conteudo | TikTok, Instagram (70K), YouTube |
+| @ARCKHÉ.tds | Marketing de Conteudo | TikTok, Instagram (70K), YouTube |
 | @lnema.tia | Inteligencia Artificial | TikTok, Instagram |
-| @inemafuturos | Estrategia e Futuro | TikTok |
-| @inema.prompts | Engenharia de Prompts | TikTok |
-| @inema.tech | Tecnologia | TikTok |
-| @inema.robot | Robotica/Automacao | TikTok |
+| @ARCKHÉfuturos | Estrategia e Futuro | TikTok |
+| @ARCKHÉ.prompts | Engenharia de Prompts | TikTok |
+| @ARCKHÉ.tech | Tecnologia | TikTok |
+| @ARCKHÉ.robot | Robotica/Automacao | TikTok |
 
-Todos convergem para **INEMA.CLUB** (cursos) e **INEMA.VIP** (comunidade premium).
+Todos convergem para **ARCKHÉ AI** (cursos) e **ARCKHÉ.VIP** (comunidade premium).
 
-Tres pilares da proposta INEMA.VIP:
+Tres pilares da proposta ARCKHÉ.VIP:
 1. **Comunicacao com Maquinas** (Engenharia de Prompt)
 2. **Automacao Empreendedora** (sistemas autonomos)
 3. **Psicologia Humana e Influencia** (conexao genuina)
 
 ---
 
-## 2. Perfil @inema.tds — Marketing de Conteudo
+## 2. Perfil @ARCKHÉ.tds — Marketing de Conteudo
 
 ### Dados
 - Instagram: 70K seguidores, 2.020 posts
-- YouTube: @inematdsx
+- YouTube: @linnoff88-devx
 
 ### Temas de Conteudo
 - Como crescer e monetizar no TikTok
 - IA aplicada ao marketing (HeyGen, Ad Creative, Hedra)
 - Estrategia e autoridade (Seth Godin, copy, gatilhos mentais)
 - Desenvolvimento pessoal aplicado
-- Cross-sell para INEMA.VIP
+- Cross-sell para ARCKHÉ.VIP
 
 ### Angulos Recorrentes
 - Educacional ("como fazer X no TikTok")
@@ -67,7 +67,7 @@ Tres pilares da proposta INEMA.VIP:
 
 ## 4. Comparativo dos Perfis
 
-| Dimensao | @inema.tds | @lnema.tia |
+| Dimensao | @ARCKHÉ.tds | @lnema.tia |
 |----------|-----------|-----------|
 | **Foco** | Marketing de Conteudo | Ferramentas e tecnicas de IA |
 | **Publico** | Criadores iniciantes/intermediarios | Profissionais que querem usar IA |
@@ -106,7 +106,7 @@ A simulacao com 9 agentes (120 rodadas Twitter + 87 Reddit = 735 acoes) revelou:
 
 ---
 
-## 6. O Paradoxo dos Perfis INEMA
+## 6. O Paradoxo dos Perfis ARCKHÉ
 
 Voces ensinam IA e marketing de conteudo usando o **MESMO formato** que o relatorio identifica como "superficial" (reels curtos, hooks, tutoriais). Isso atrai publico, mas atrai o publico **consumidor**, nao o **construtor**.
 
@@ -114,7 +114,7 @@ A estrategia multicanal e sofisticada, mas o formato dentro de cada canal replic
 
 ---
 
-## 7. Sugestoes de Conteudo — @inema.tds
+## 7. Sugestoes de Conteudo — @ARCKHÉ.tds
 
 | # | Hook/Gatilho | Formato | Objetivo |
 |---|-------------|---------|----------|
@@ -124,7 +124,7 @@ A estrategia multicanal e sofisticada, mas o formato dentro de cada canal replic
 | 4 | "Seu seguidor te segue por atalho. Seu cliente paga por transformacao. Voce esta falando com quem?" | Reel texto | Filtro de publico |
 | 5 | "O algoritmo te paga por views. Sua comunidade te paga por resultado. Escolha um." | Carrossel | Posicionamento estrategico |
 | 6 | "3 hooks que atraem CLIENTES, nao curiosos" | Reel pratico | Atrai publico certo |
-| 7 | "Pare de ensinar 'como fazer'. Comece a perguntar 'por que fazer'." | Reel reflexivo | Diferenciacao INEMA |
+| 7 | "Pare de ensinar 'como fazer'. Comece a perguntar 'por que fazer'." | Reel reflexivo | Diferenciacao ARCKHÉ |
 
 ---
 
@@ -136,7 +136,7 @@ A estrategia multicanal e sofisticada, mas o formato dentro de cada canal replic
 | 2 | "IA nao vai substituir seu trabalho. Vai substituir quem usa IA sem pensar." | Reel talking head | Filtro: ferramenta vs autonomia |
 | 3 | "Voce esta usando ChatGPT como Google. Deixa eu te mostrar o que ele realmente faz." | Tutorial com twist | Hook familiar + profundidade |
 | 4 | "Rodei uma simulacao com Qwen 32B local. Zero custo. 735 acoes. Aqui esta como." | Reel tecnico | Autoridade + open source |
-| 5 | "A ferramenta de IA que ninguem fala porque exige que voce PENSE." | Reel provocativo | Posiciona INEMA diferente |
+| 5 | "A ferramenta de IA que ninguem fala porque exige que voce PENSE." | Reel provocativo | Posiciona ARCKHÉ diferente |
 | 6 | "Construi um agente que analisa hooks virais. Ele encontrou 3 padroes que humanos nao veem." | Serie | Bridge IA + marketing |
 | 7 | "Ollama + Qwen + MiroFish: simulacoes de IA 100% gratis no seu PC" | Tutorial longo | Atrai construtor, nao consumidor |
 
@@ -155,7 +155,7 @@ Cada reel pergunta ao publico de que lado eles estao. Isso filtra e engaja. Exem
 
 ### C. Cross-post com angulos diferentes
 Mesmo insight do relatorio:
-- @inema.tds foca no **marketing** ("por que seus hooks atraem o publico errado")
+- @ARCKHÉ.tds foca no **marketing** ("por que seus hooks atraem o publico errado")
 - @lnema.tia foca na **tecnologia** ("como 9 agentes de IA revelaram isso")
 
 ### D. Dados reais da simulacao como prova
@@ -165,20 +165,20 @@ Mesmo insight do relatorio:
 Em vez de "como fazer X", perguntar "voce deveria fazer X?". Isso:
 - Reduz vanity metrics (views)
 - Aumenta qualidade do publico
-- Gera mais conversao para INEMA.VIP
+- Gera mais conversao para ARCKHÉ.VIP
 
 ---
 
 ## 10. Proximos Passos Recomendados
 
-1. **Nova simulacao no MiroFish** com prompt focado em geracao de conteudo viral para INEMA
-2. **Extrair os melhores hooks** das 735 acoes ja geradas e adaptar para o nicho INEMA
+1. **Nova simulacao no MiroFish** com prompt focado em geracao de conteudo viral para ARCKHÉ
+2. **Extrair os melhores hooks** das 735 acoes ja geradas e adaptar para o nicho ARCKHÉ
 3. **Testar 3-5 hooks** da lista acima nas proximas 2 semanas e medir engajamento
 4. **Criar fluxo automatizado** (n8n/Make) que usa a base de conhecimento do MiroFish para sugerir hooks semanais
-5. **Serie documentario** mostrando o MiroFish em acao — conteudo unico que so INEMA pode fazer
+5. **Serie documentario** mostrando o MiroFish em acao — conteudo unico que so ARCKHÉ pode fazer
 
 ---
 
 *Documento gerado em 20/03/2026*
-*Base: Simulacao MiroFish (Gatilhos Project) + Analise TikTok @inema.tds e @lnema.tia*
+*Base: Simulacao MiroFish (Gatilhos Project) + Analise TikTok @ARCKHÉ.tds e @lnema.tia*
 *735 acoes simuladas | 9 agentes | 120 rodadas Twitter + 87 rodadas Reddit*

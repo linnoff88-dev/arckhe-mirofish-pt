@@ -201,7 +201,7 @@ DeepSearchAgent (pesquisa profunda independente)
 
 ---
 
-## 8. Aplicacao para o Caso INEMA
+## 8. Aplicacao para o Caso ARCKHÉ
 
 ### Cenario ideal com BettaFish + MiroFish
 
@@ -216,8 +216,8 @@ DeepSearchAgent (pesquisa profunda independente)
    - Gaps no mercado de conteudo
 
 3. **MiroFish** recebe o relatorio como seed e simula:
-   - "Se INEMA lancar uma serie sobre agentes IA, como o publico reagiria?"
-   - "Quais hooks converteriam mais para INEMA.VIP?"
+   - "Se ARCKHÉ lancar uma serie sobre agentes IA, como o publico reagiria?"
+   - "Quais hooks converteriam mais para ARCKHÉ.VIP?"
    - "Como o publico se comportaria se oferecessemos mentoria gratuita por 7 dias?"
 
 4. **Resultado:** Estrategia de conteudo baseada em dados reais + simulacao preditiva

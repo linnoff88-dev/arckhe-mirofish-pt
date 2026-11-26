@@ -89,7 +89,7 @@
 
 ---
 
-## 3. Simulacao de Custos para INEMA + BettaFish
+## 3. Simulacao de Custos para ARCKHÉ + BettaFish
 
 ### Por analise BettaFish
 
@@ -344,7 +344,7 @@ E possivel rodar BettaFish com custo ZERO:
 
 ---
 
-## 8. Recomendacao para INEMA
+## 8. Recomendacao para ARCKHÉ
 
 ### Fase 1: Teste (custo zero)
 - BettaFish local com Docker
