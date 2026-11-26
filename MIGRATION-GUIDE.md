@@ -1,7 +1,7 @@
-# Guia de Migração - Correções e Melhorias MiroFish
+# Guia de Migraçêo - Correções e Melhorias MiroFish
 
 > Use este documento para aplicar as correções no projeto original.
-> Cada seção tem: arquivo, problema, e o código exato para corrigir.
+> Cada seçêo tem: arquivo, problema, e o código exato para corrigir.
 > Pode ser usado como prompt para o Claude em outro projeto.
 
 ---
@@ -12,18 +12,18 @@ Cole este prompt no Claude Code dentro do projeto original:
 
 ```
 Preciso aplicar as seguintes correções e melhorias no MiroFish.
-Leia o arquivo MIGRATION-GUIDE.md e aplique cada correção na ordem.
-Não altere lógica existente além do descrito.
+Leia o arquivo MIGRATION-GUIDE.md e aplique cada correçêo na ordem.
+Nêo altere lógica existente além do descrito.
 ```
 
 ---
 
-## PARTE 1: CORREÇÕES CRÍTICAS (backend não inicia sem elas)
+## PARTE 1: CORREÇÕES CRÍTICAS (backend nêo inicia sem elas)
 
 ### 1. Funções ausentes no config.py
 
 **Arquivo:** `backend/app/config.py`
-**Problema:** `_get_bool_env` e `_get_cors_origins` são referenciadas mas não existem.
+**Problema:** `_get_bool_env` e `_get_cors_origins` sêo referenciadas mas nêo existem.
 
 **Adicionar ANTES da classe Config:**
 ```python
@@ -57,7 +57,7 @@ def _get_cors_origins():
 from ..services.graph_builder import GraphBuilderService
 ```
 
-**Adicionar** o import dentro da função `run_build()`, logo antes de `builder = GraphBuilderService()`:
+**Adicionar** o import dentro da funçêo `run_build()`, logo antes de `builder = GraphBuilderService()`:
 ```python
 from ..services.graph_builder import GraphBuilderService
 builder = GraphBuilderService()
@@ -89,7 +89,7 @@ result = subprocess.run(
 )
 ```
 
-**Nota:** Timeout também aumentado de 120s para 300s (5 min) para suportar geração de relatórios longos.
+**Nota:** Timeout também aumentado de 120s para 300s (5 min) para suportar geraçêo de relatórios longos.
 
 Também atualizar a mensagem de timeout:
 ```python
@@ -214,18 +214,18 @@ llm_base_url=self.llm.base_url,
 
 ---
 
-## PARTE 3: PROBLEMA DE FLUXO — SIMULAÇÃO REINICIA AO DAR REFRESH
+## PARTE 3: PROBLEMA DE FLUXO — SIMULAÇêO REINICIA AO DAR REFRESH
 
-### 6. Step3 reinicia simulação ao montar
+### 6. Step3 reinicia simulaçêo ao montar
 
 **Arquivo:** `frontend/src/components/Step3Simulation.vue`
-**Problema:** `onMounted` chama `doStartSimulation()` com `force: true`, reiniciando a simulação toda vez que a página carrega (refresh, navegação). Perde todos os dados.
+**Problema:** `onMounted` chama `doStartSimulation()` com `force: true`, reiniciando a simulaçêo toda vez que a página carrega (refresh, navegaçêo). Perde todos os dados.
 
 **Substituir o onMounted:**
 ```javascript
 // ANTES (problemático):
 onMounted(() => {
-  addLog('Inicializando execução da simulação - Etapa 3')
+  addLog('Inicializando execuçêo da simulaçêo - Etapa 3')
   if (props.simulationId) {
     doStartSimulation()
   }
@@ -236,7 +236,7 @@ onMounted(() => {
 ```javascript
 // DEPOIS (detecta estado antes de agir):
 onMounted(async () => {
-  addLog('Inicializando execução da simulação - Etapa 3')
+  addLog('Inicializando execuçêo da simulaçêo - Etapa 3')
   if (props.simulationId) {
     // First check if simulation already completed or is running
     try {
@@ -244,14 +244,14 @@ onMounted(async () => {
       if (res.success && res.data) {
         const status = res.data.runner_status
         if (status === 'completed' || status === 'stopped') {
-          addLog('✓ Simulação já concluída — pronta para gerar relatório')
+          addLog('✓ Simulaçêo já concluída — pronta para gerar relatório')
           phase.value = 2
           runStatus.value = res.data
           emit('update-status', 'completed')
           return
         }
         if (status === 'running') {
-          addLog('Simulação em andamento — retomando monitoramento...')
+          addLog('Simulaçêo em andamento — retomando monitoramento...')
           phase.value = 1
           runStatus.value = res.data
           startStatusPolling()
@@ -269,15 +269,15 @@ onMounted(async () => {
 
 ---
 
-## PARTE 4: PROBLEMA DE FLUXO — PROJETO NÃO DETECTA ETAPA ATUAL
+## PARTE 4: PROBLEMA DE FLUXO — PROJETO NêO DETECTA ETAPA ATUAL
 
-### 7. Navegação entre etapas não persiste estado
+### 7. Navegaçêo entre etapas nêo persiste estado
 
-**Problema:** Ao abrir um projeto que já passou pelo Step 3 (simulação completa), o frontend volta ao Step 2 e mostra "Iniciar Simulação" — que cria uma NOVA simulação, perdendo a anterior.
+**Problema:** Ao abrir um projeto que já passou pelo Step 3 (simulaçêo completa), o frontend volta ao Step 2 e mostra "Iniciar Simulaçêo" — que cria uma NOVA simulaçêo, perdendo a anterior.
 
-**Causa raiz:** O projeto (`project.json`) não guarda `current_step`, `simulation_id`, nem `report_id`. Cada view é independente e não sabe o que já foi feito.
+**Causa raiz:** O projeto (`project.json`) nêo guarda `current_step`, `simulation_id`, nem `report_id`. Cada view é independente e nêo sabe o que já foi feito.
 
-**Correção necessária (múltiplos arquivos):**
+**Correçêo necessária (múltiplos arquivos):**
 
 #### 7a. Backend — adicionar campos ao projeto
 **Arquivo:** `backend/app/models/project.py`
@@ -290,8 +290,8 @@ report_id: Optional[str] = None
 
 Atualizar `current_step` conforme o projeto avança:
 - Step 1 completo (grafo construído) → `current_step = 2`
-- Step 2 completo (simulação criada) → `current_step = 3`
-- Step 3 completo (simulação rodou) → `current_step = 4`
+- Step 2 completo (simulaçêo criada) → `current_step = 3`
+- Step 3 completo (simulaçêo rodou) → `current_step = 4`
 - Step 4 completo (relatório gerado) → `current_step = 5`
 
 #### 7b. Frontend — detectar etapa ao abrir projeto
@@ -327,20 +327,20 @@ const openProject = (proj) => {
 
 ## PARTE 5: ENTREVISTAS OFFLINE (ambiente OASIS encerrado)
 
-### 8. Entrevistas falham quando o ambiente OASIS não está rodando
+### 8. Entrevistas falham quando o ambiente OASIS nêo está rodando
 
-**Problema:** A ferramenta `interview_agents` do Report Agent precisa que o processo OASIS esteja vivo em memória. Quando a simulação termina ou o backend reinicia, as entrevistas falham:
+**Problema:** A ferramenta `interview_agents` do Report Agent precisa que o processo OASIS esteja vivo em memória. Quando a simulaçêo termina ou o backend reinicia, as entrevistas falham:
 ```
 WARNING: Interview API call failed (environment not running?)
 ```
 
 **Impacto:** O relatório é gerado sem as entrevistas, perdendo dados qualitativos dos agentes.
 
-**Quando funciona:** Gerar relatório IMEDIATAMENTE após a simulação completar, sem reiniciar o backend. O script OASIS entra em "command-waiting mode" e aceita entrevistas.
+**Quando funciona:** Gerar relatório IMEDIATAMENTE após a simulaçêo completar, sem reiniciar o backend. O script OASIS entra em "command-waiting mode" e aceita entrevistas.
 
-**Correção recomendada — Entrevistas Offline:**
+**Correçêo recomendada — Entrevistas Offline:**
 
-#### 8a. Salvar respostas dos agentes durante a simulação
+#### 8a. Salvar respostas dos agentes durante a simulaçêo
 **Arquivo:** `backend/scripts/run_parallel_simulation.py`
 Ao final de cada rodada, salvar o estado de cada agente (posts, opiniões, memória) em arquivo:
 ```python
@@ -425,10 +425,10 @@ if stop_check and stop_check():
 
 **Arquivo:** `frontend/src/views/Home.vue`
 - Lista de projetos existentes com cards clicáveis
-- Campo "Nome do Projeto" na criação
+- Campo "Nome do Projeto" na criaçêo
 - Botões: ✎ editar, ◼ parar, ▶ continuar, ↻ refazer, ✕ excluir
 - Status com bolinha colorida animada
-- Painel de configuração de LLMs com 7 providers e presets
+- Painel de configuraçêo de LLMs com 7 providers e presets
 
 **Arquivo:** `frontend/src/views/MainView.vue` (e outras views)
 - Nome do projeto em destaque no topo com project_id abaixo
@@ -438,7 +438,7 @@ if stop_check and stop_check():
 
 ---
 
-## PARTE 7: CONFIGURAÇÃO DE LLMs
+## PARTE 7: CONFIGURAÇêO DE LLMs
 
 ### 11. Arquitetura de LLMs por etapa
 
@@ -447,20 +447,20 @@ O MiroFish usa LLMs em 6 etapas. Cada uma pode usar um provider diferente:
 | # | Etapa | Arquivo | Usa LLMClient? | Recomendado |
 |---|-------|---------|----------------|-------------|
 | 1 | Ontologia/Grafo | `entity_extractor.py` | ✓ Sim | Claude ou 70B+ |
-| 2 | Personas | `oasis_profile_generator.py` | ✓ Sim (após correção 4) | Claude ou 70B+ |
-| 3 | Config simulação | `simulation_config_generator.py` | ✓ Sim (após correção 5) | Claude ou 70B+ |
-| 4 | Simulação OASIS | `scripts/run_parallel_simulation.py` | ✗ Não (usa camel-ai) | API OpenAI-compatible |
+| 2 | Personas | `oasis_profile_generator.py` | ✓ Sim (após correçêo 4) | Claude ou 70B+ |
+| 3 | Config simulaçêo | `simulation_config_generator.py` | ✓ Sim (após correçêo 5) | Claude ou 70B+ |
+| 4 | Simulaçêo OASIS | `scripts/run_parallel_simulation.py` | ✗ Nêo (usa camel-ai) | API OpenAI-compatible |
 | 5 | Relatório | report agent via `llm_client.py` | ✓ Sim | Claude ou analítico |
-| 6 | Chat/Interação | via `llm_client.py` | ✓ Sim | Conversacional |
+| 6 | Chat/Interaçêo | via `llm_client.py` | ✓ Sim | Conversacional |
 
-**Nota sobre Etapa 4:** O script usa `camel-ai` que exige `OPENAI_API_KEY`. Não funciona com `claude-cli`. Precisa de API key de provider OpenAI-compatible (OpenAI, Ollama, Groq, OpenRouter).
+**Nota sobre Etapa 4:** O script usa `camel-ai` que exige `OPENAI_API_KEY`. Nêo funciona com `claude-cli`. Precisa de API key de provider OpenAI-compatible (OpenAI, Ollama, Groq, OpenRouter).
 
 ### Exemplo de `.env` híbrido
 ```bash
 # Provider principal (etapas 1-3, 5-6)
 LLM_PROVIDER=claude-cli
 
-# API para simulação OASIS (etapa 4) — precisa ser OpenAI-compatible
+# API para simulaçêo OASIS (etapa 4) — precisa ser OpenAI-compatible
 LLM_API_KEY=ollama
 LLM_BASE_URL=http://localhost:11434/v1
 LLM_MODEL_NAME=qwen2.5:32b
@@ -469,32 +469,32 @@ LLM_MODEL_NAME=qwen2.5:32b
 ### Providers suportados
 | Provider | Base URL | Modelos sugeridos | Precisa API key? |
 |----------|----------|-------------------|------------------|
-| Claude CLI | — | (usa assinatura) | Não |
+| Claude CLI | — | (usa assinatura) | Nêo |
 | OpenAI | `https://api.openai.com/v1` | gpt-4o, gpt-4o-mini | Sim |
 | Anthropic | `https://api.anthropic.com` | claude-sonnet-4, claude-opus-4 | Sim |
 | Groq | `https://api.groq.com/openai/v1` | llama-3.3-70b-versatile | Sim (grátis) |
 | OpenRouter | `https://openrouter.ai/api/v1` | qwen/qwen-2.5-72b-instruct | Sim |
-| Ollama | `http://localhost:11434/v1` | qwen2.5:32b, llama3.1:70b | Não |
+| Ollama | `http://localhost:11434/v1` | qwen2.5:32b, llama3.1:70b | Nêo |
 
 ---
 
-## Ordem de aplicação recomendada
+## Ordem de aplicaçêo recomendada
 
-### Prioridade 1 — Backend não funciona sem estas:
-1. Correção 1 (config.py — funções ausentes)
-2. Correção 2 (build_graph.py — import circular)
-3. Correção 3 (llm_client.py — stdin + timeout)
+### Prioridade 1 — Backend nêo funciona sem estas:
+1. Correçêo 1 (config.py — funções ausentes)
+2. Correçêo 2 (build_graph.py — import circular)
+3. Correçêo 3 (llm_client.py — stdin + timeout)
 
 ### Prioridade 2 — Suporte a claude-cli:
-4. Correção 4 (oasis_profile_generator → LLMClient)
-5. Correção 5 (simulation_config_generator → LLMClient)
+4. Correçêo 4 (oasis_profile_generator → LLMClient)
+5. Correçêo 5 (simulation_config_generator → LLMClient)
 
-### Prioridade 3 — Fluxo não perde dados:
-6. Correção 6 (Step3 detecta simulação completada)
-7. Correção 7 (projeto persiste etapa atual)
-8. Correção 8 (entrevistas offline)
+### Prioridade 3 — Fluxo nêo perde dados:
+6. Correçêo 6 (Step3 detecta simulaçêo completada)
+7. Correçêo 7 (projeto persiste etapa atual)
+8. Correçêo 8 (entrevistas offline)
 
 ### Prioridade 4 — Interface:
 9. Melhoria 9 (parar/retomar builds)
 10. Melhoria 10 (projetos na home, nome, LLM config)
-11. Configuração 11 (LLMs por etapa)
+11. Configuraçêo 11 (LLMs por etapa)
